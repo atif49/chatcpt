@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BusinessPro | Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="antialiased text-gray-900 bg-gray-50">
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+      <div class="max-w-7xl mx-auto px-6 flex items-center justify-between h-16">
+        <a href="index.html" class="flex items-center">
+          <img src="https://img.freepik.com/free-vector/business-logo-template-minimal-branding-design-vector_53876-136229.jpg?semt=ais_hybrid&w=740&q=80" alt="logo" class="h-8 w-auto" />
+          <span class="ml-2 text-xl font-bold text-blue-700">BusinessPro</span>
+        </a>
+
+        <nav class="hidden lg:flex space-x-10">
+          <a href="index.html" class="text-blue-600 font-medium">Home</a>
+          <a href="about.html" class="hover:text-blue-600">About</a>
+          <a href="solutions.html" class="hover:text-blue-600">Solutions</a>
+          <a href="contact.html" class="hover:text-blue-600">Contact</a>
+        </nav>
+
+        <a href="contact.html"
+          class="hidden lg:inline-flex px-5 py-2 bg-blue-600 text-white rounded-md font-semibold hover:bg-blue-700">
+          Get Started
+        </a>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-blue-50 to-blue-100 py-24 text-center">
+      <div class="max-w-3xl mx-auto px-6">
+        <h1 class="text-5xl font-bold text-gray-900 mb-6">Empower Your Business with Smart Solutions</h1>
+        <p class="text-lg text-gray-600 mb-8">
+          We help companies grow through data-driven marketing, automation, and modern web technologies.
+        </p>
+        <a href="solutions.html"
+          class="px-8 py-3 bg-blue-600 text-white font-semibold rounded-md hover:bg-blue-700 transition">
+          Explore Solutions
+        </a>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="py-20 bg-white">
+      <div class="max-w-6xl mx-auto px-6 text-center">
+        <h2 class="text-3xl font-bold mb-4">Why Choose Us?</h2>
+        <p class="text-gray-600 mb-12">Trusted by 100+ businesses worldwide for their digital success.</p>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div class="p-6 bg-gray-50 rounded-lg shadow hover:shadow-lg transition">
+            <h3 class="font-semibold text-lg mb-2 text-blue-600">Data-Driven Strategy</h3>
+            <p class="text-gray-600">We build strategies based on analytics and measurable results.</p>
+          </div>
+
+          <div class="p-6 bg-gray-50 rounded-lg shadow hover:shadow-lg transition">
+            <h3 class="font-semibold text-lg mb-2 text-blue-600">Automation Tools</h3>
+            <p class="text-gray-600">Automate your marketing and sales effortlessly with our tools.</p>
+          </div>
+
+          <div class="p-6 bg-gray-50 rounded-lg shadow hover:shadow-lg transition">
+            <h3 class="font-semibold text-lg mb-2 text-blue-600">24/7 Support</h3>
+            <p class="text-gray-600">Our team is always available to assist your business operations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="bg-blue-600 py-16 text-center text-white">
+      <h2 class="text-3xl font-bold mb-4">Ready to Scale Your Business?</h2>
+      <p class="mb-8 text-blue-100">Get in touch with our experts to start your digital transformation today.</p>
+      <a href="contact.html"
+        class="bg-white text-blue-700 px-8 py-3 rounded-md font-semibold hover:bg-gray-100 transition">Contact Us</a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t text-center py-6 text-gray-500 text-sm">
+      © 2025 BusinessPro. All rights reserved.
+    </footer>
+  </body>
+
+
+  <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+<df-messenger
+  intent="WELCOME"
+  chat-title="atifbot"
+  agent-id="b147d664-0acc-44c9-b12b-975bde068ad6"
+  language-code="en"
+></df-messenger>
+</html>
